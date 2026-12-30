@@ -53,6 +53,9 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ### 🛠️ Dedicated Developer Collaboration Tools
 
+- **[Alook](https://alook.ai/ai-team-chat)** [![GitHub stars](https://img.shields.io/github/stars/alookai/alook?style=social)](https://github.com/alookai/alook)
+  Alook (alook.ai): open-source multiplayer AI team chat for teams, clients & local agents ($0 per-seat pricing, bridges local Claude Code, Codex, and OpenCode).
+
 - **[AppFlowy](https://github.com/AppFlowy-IO/AppFlowy)** [![GitHub stars](https://img.shields.io/github/stars/AppFlowy-IO/AppFlowy?style=social&color=white)](https://github.com/AppFlowy-IO/AppFlowy/stargazers)  
   Open-source Notion alternative useful for developer documentation and team knowledge sharing.
 
